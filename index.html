@@ -41,13 +41,13 @@
     <h2>3. Data Storage &amp; Security</h2>
     <p>All app data is stored locally on your device's internal storage. We do not operate any servers, cloud storage, or analytics services. Your inspection reports, photos, videos, and recordings remain entirely under your control.</p>
 
-    <h2>4. Third-Party Services</h2>
-    <p>LB Inspect uses the following third-party services that operate on-device:</p>
+    <h2>4. Third-Party Services &amp; On-Device Processing</h2>
+    <p>LB Inspect performs all scanning and location processing <strong>on your device</strong>. Depending on your platform, the app uses the operating system's built-in frameworks:</p>
     <ul>
-        <li><strong>Google ML Kit</strong> — For QR/barcode scanning and document scanning. Processing is performed on-device. Please refer to <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a> for more information.</li>
-        <li><strong>Google Play Services (Location)</strong> — For obtaining GPS coordinates when requested by the user.</li>
+        <li><strong>iOS:</strong> Apple VisionKit and AVFoundation (document and barcode/QR scanning), and Core Location with MapKit (GPS coordinates and map snapshots).</li>
+        <li><strong>Android:</strong> Google ML Kit (document and barcode/QR scanning) and Google Play Services Location (GPS coordinates). Please refer to <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a> for more information.</li>
     </ul>
-    <p>These services may collect limited diagnostic data as described in their respective privacy policies. LB Inspect itself does not send any data to these services beyond what is required for the specific feature you initiate.</p>
+    <p>These frameworks process data on-device. LB Inspect itself does not send your content to us or any third party beyond what is required for the specific feature you initiate. Subscriptions are processed by the respective app store (Apple App Store or Google Play); we never receive your payment details.</p>
 
     <h2>5. Data Sharing</h2>
     <p>We do <strong>not</strong> share, sell, or transfer your data to any third parties. When you use the "Share Report" feature, the app invokes your device's standard sharing mechanism — the data is sent only to the app or contact you choose.</p>
